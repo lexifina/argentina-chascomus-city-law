@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/chascomus/acts",
+ "path": "argentina/buenos-aires/chascomus/acts",
+ "acts": 206,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Chascomús (SIBOM)",
+ "name": "Chascomús",
+ "code": "AR-B-CHASCOMUS",
+ "language": "es",
+ "coverage": "206 acts, 207 dated versions from 2017-09-06 to 2026-10-10",
+ "history": "in-force",
+ "history_from": "2017-09-06",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Boletín Oficial Municipal de Chascomús (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
